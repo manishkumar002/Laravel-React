@@ -232,4 +232,3 @@ In this project:
 
 ---
 
-✅ **Author:** XTeam Code Repo
