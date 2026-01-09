@@ -5,7 +5,7 @@ This README explains the **complete setup** of Laravel with React + Inertia.js a
 In this project, CRUD is implemented in **two different ways**:
 
 1. **Using Inertia.js (Controller → React Pages)**
-2. **Using REST API (Controller → API → React via Axios/Fetch)**
+2. **Using REST API (Controller → API → React via Axios)**
 
 ---
 
@@ -28,7 +28,7 @@ project-root/
 │   └── Http/
 │       └── Controllers/
 │           ├── ContactController.php
-│           └── Api/ContactApiController.php
+│           └── ContactApiController.php
 │
 │── resources/
 │   └── js/
