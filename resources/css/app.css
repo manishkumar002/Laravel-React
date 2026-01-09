@@ -1,0 +1,20 @@
+.headerNev {
+    padding: 15px 30px;
+    background: #4c4c4d;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.linkNev {
+    color: #fff;
+    margin-left: 15px;
+    text-decoration: none;
+    font-size: 16px;
+    font-family: sofia;
+}
+
+.font_family{
+    font-family: sofia;
+}
